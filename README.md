@@ -9,3 +9,9 @@ Open `StudyPlanner.sln` in Visual Studio and build, or run:
 ```
 dotnet build
 ```
+
+## Run tests
+
+```
+dotnet test
+```
